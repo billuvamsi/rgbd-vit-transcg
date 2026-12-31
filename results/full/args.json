@@ -1,0 +1,19 @@
+{
+ "data": "data/transcg",
+ "out": "runs/full",
+ "bs": 8,
+ "accum": 2,
+ "epochs": 20,
+ "stride": 1,
+ "n_val": 10,
+ "workers": 16,
+ "size": [
+  644,
+  476
+ ],
+ "seed": 0,
+ "overfit": false,
+ "test": false,
+ "scratch": false,
+ "no_valid": false
+}
