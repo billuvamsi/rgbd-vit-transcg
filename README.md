@@ -8,7 +8,7 @@ Depth cameras fail on glass and shiny objects: the depth is missing, or it belon
 
 *A typical test image. The sensor sees through three glasses; the model recovers their shapes.*
 
-Full write-up: [report.pdf](report.pdf)
+Full write-up: [project report (PDF)](RGB_D_Depth_Completion_for_Transparent_Objects_with_DINOv2.pdf)
 
 ## Results
 
@@ -66,7 +66,7 @@ cd ~/rgbd-vit
 python -m venv venv && source venv/bin/activate
 pip install -r requirements.txt
 
-mkdir -p data && bash get_data.sh
+mkdir -p data && bash get_data.sh {1..13}
 
 # Train, test, then make the figures
 python train.py --out runs/full --stride 1 --n-val 10 --epochs 20 --workers 16
